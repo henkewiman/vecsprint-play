@@ -1,7 +1,5 @@
-==========================================================================
-                              VEC-SPRINT 1.0
-                          for the beloved Vectrex
-==========================================================================
+VEC-SPRINT 1.0
+for the beloved Vectrex
 
 A fast-paced, top-down vector arcade racer inspired by the
 classic Sprint series. Beat the AI opponent across two unique
